@@ -1,0 +1,14 @@
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\bin\Debug\net8.0\Project-Ex_3.exe
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\bin\Debug\net8.0\Project-Ex_3.deps.json
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\bin\Debug\net8.0\Project-Ex_3.runtimeconfig.json
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\bin\Debug\net8.0\Project-Ex_3.dll
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\bin\Debug\net8.0\Project-Ex_3.pdb
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.AssemblyInfoInputs.cache
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.AssemblyInfo.cs
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.csproj.CoreCompileInputs.cache
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.dll
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\refint\Project-Ex_3.dll
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.pdb
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\Project-Ex_3.genruntimeconfig.cache
+C:\Users\МАРТИН КАЛЧЕВ\Desktop\Project Exs\Project-Ex_1\Project-Ex_3\obj\Debug\net8.0\ref\Project-Ex_3.dll

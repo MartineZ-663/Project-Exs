@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EED4AEF-3F98-478E-A86A-0349F401836E}|Project-Ex_3\\Project-Ex_3.csproj|c:\\users\\\u043C\u0430\u0440\u0442\u0438\u043D \u043A\u0430\u043B\u0447\u0435\u0432\\desktop\\project exs\\project exs\\project exs\\project-ex_1\\project-ex_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EED4AEF-3F98-478E-A86A-0349F401836E}|Project-Ex_3\\Project-Ex_3.csproj|solutionrelative:project-ex_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{769AA2DE-BC62-4E4F-AB65-97BBC6D4274D}|Project-Ex_2\\Project-Ex_2.csproj|c:\\users\\\u043C\u0430\u0440\u0442\u0438\u043D \u043A\u0430\u043B\u0447\u0435\u0432\\desktop\\project exs\\project exs\\project exs\\project-ex_1\\project-ex_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{769AA2DE-BC62-4E4F-AB65-97BBC6D4274D}|Project-Ex_2\\Project-Ex_2.csproj|solutionrelative:project-ex_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7509BEBA-9FB8-43A9-A63B-115678E4716C}|Project-Ex_1\\Project-Ex_1.csproj|c:\\users\\\u043C\u0430\u0440\u0442\u0438\u043D \u043A\u0430\u043B\u0447\u0435\u0432\\desktop\\project exs\\project exs\\project exs\\project-ex_1\\project-ex_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7509BEBA-9FB8-43A9-A63B-115678E4716C}|Project-Ex_1\\Project-Ex_1.csproj|solutionrelative:project-ex_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\Project-Ex_3\\Program.cs",
+              "RelativeDocumentMoniker": "Project-Ex_3\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\Project-Ex_3\\Program.cs",
+              "RelativeToolTip": "Project-Ex_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T16:10:28.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\Project-Ex_2\\Program.cs",
+              "RelativeDocumentMoniker": "Project-Ex_2\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\Project-Ex_2\\Program.cs",
+              "RelativeToolTip": "Project-Ex_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T15:34:15.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\Project-Ex_1\\Program.cs",
+              "RelativeDocumentMoniker": "Project-Ex_1\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u0420\u0422\u0418\u041D \u041A\u0410\u041B\u0427\u0415\u0412\\Desktop\\Project Exs\\Project Exs\\Project Exs\\Project-Ex_1\\Project-Ex_1\\Program.cs",
+              "RelativeToolTip": "Project-Ex_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T14:45:17.214Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
